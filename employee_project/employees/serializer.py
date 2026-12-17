@@ -1,0 +1,6 @@
+from rest_framework import serializers
+from .models import Employees
+class EmployeeSerializer(serializers.ModelSerializer):
+    class Meta:
+        Model=Employees
+        fields='__all__'
